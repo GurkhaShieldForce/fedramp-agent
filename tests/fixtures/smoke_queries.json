@@ -1,0 +1,323 @@
+{
+  "tests": [
+    {
+      "id": "lookup-AFC-FRP-VRE",
+      "type": "rule_lookup",
+      "input": "AFC-FRP-VRE",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup-AFC-FRP-CDS",
+      "type": "rule_lookup",
+      "input": "AFC-FRP-CDS",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup-AFC-FRP-UFS",
+      "type": "rule_lookup",
+      "input": "AFC-FRP-UFS",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup-AFC-FRP-PNT",
+      "type": "rule_lookup",
+      "input": "AFC-FRP-PNT",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup-AFC-FRP-RQA",
+      "type": "rule_lookup",
+      "input": "AFC-FRP-RQA",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup-AFC-FRP-ERT",
+      "type": "rule_lookup",
+      "input": "AFC-FRP-ERT",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup-AFC-FRP-COR",
+      "type": "rule_lookup",
+      "input": "AFC-FRP-COR",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup-AFC-FRP-RPM",
+      "type": "rule_lookup",
+      "input": "AFC-FRP-RPM",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup-AFC-CSO-INB",
+      "type": "rule_lookup",
+      "input": "AFC-CSO-INB",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup-AFC-CSO-NOC",
+      "type": "rule_lookup",
+      "input": "AFC-CSO-NOC",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup-AFC-CSO-TFG",
+      "type": "rule_lookup",
+      "input": "AFC-CSO-TFG",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup-AFC-CSO-RCV",
+      "type": "rule_lookup",
+      "input": "AFC-CSO-RCV",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup-AFC-CSO-CRA",
+      "type": "rule_lookup",
+      "input": "AFC-CSO-CRA",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup-AFC-CSO-EMR",
+      "type": "rule_lookup",
+      "input": "AFC-CSO-EMR",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup-AFC-CSO-IMA",
+      "type": "rule_lookup",
+      "input": "AFC-CSO-IMA",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "scope-0",
+      "type": "scope",
+      "answers": {
+        "federal_data": "No"
+      },
+      "expect": "OUT_OF_SCOPE"
+    },
+    {
+      "id": "scope-1",
+      "type": "scope",
+      "answers": {
+        "federal_data": "Yes",
+        "impact": "Significant",
+        "category": "General SaaS"
+      },
+      "expect": "IN_SCOPE"
+    },
+    {
+      "id": "scope-2",
+      "type": "scope",
+      "answers": {
+        "federal_data": "Yes",
+        "category": "Social media / comms",
+        "social_policy": "Yes"
+      },
+      "expect": "OUT_OF_SCOPE"
+    },
+    {
+      "id": "scope-3",
+      "type": "scope",
+      "answers": {
+        "federal_data": "Yes",
+        "category": "Social media / comms",
+        "social_policy": "No"
+      },
+      "expect": "IN_SCOPE"
+    },
+    {
+      "id": "scope-4",
+      "type": "scope",
+      "answers": {
+        "federal_data": "Yes",
+        "category": "Info provider",
+        "permanent_data": "No, temporary"
+      },
+      "expect": "OUT_OF_SCOPE"
+    },
+    {
+      "id": "scope-5",
+      "type": "scope",
+      "answers": {
+        "federal_data": "Yes",
+        "impact": "Negligible"
+      },
+      "expect": "LIKELY_OUT_OF_SCOPE"
+    },
+    {
+      "id": "scope-6",
+      "type": "scope",
+      "answers": {
+        "federal_data": "Yes",
+        "multi_agency": "No",
+        "integration": "No"
+      },
+      "expect": "OUT_OF_SCOPE"
+    },
+    {
+      "id": "scope-7",
+      "type": "scope",
+      "answers": {
+        "federal_data": "Maybe",
+        "impact": "Minor"
+      },
+      "expect": "IN_SCOPE"
+    },
+    {
+      "id": "scope-8",
+      "type": "scope",
+      "answers": {
+        "federal_data": "Yes",
+        "multi_agency": "Yes",
+        "impact": "Debilitating"
+      },
+      "expect": "IN_SCOPE"
+    },
+    {
+      "id": "scope-9",
+      "type": "scope",
+      "answers": {},
+      "expect": "AMBIGUOUS"
+    },
+    {
+      "id": "ksi-KSI-CED-RAT",
+      "type": "ksi_lookup",
+      "input": "KSI-CED-RAT",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "ksi-KSI-CMT-LMC",
+      "type": "ksi_lookup",
+      "input": "KSI-CMT-LMC",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "ksi-KSI-CMT-RMV",
+      "type": "ksi_lookup",
+      "input": "KSI-CMT-RMV",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "ksi-KSI-CMT-RVP",
+      "type": "ksi_lookup",
+      "input": "KSI-CMT-RVP",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "ksi-KSI-CMT-VTD",
+      "type": "ksi_lookup",
+      "input": "KSI-CMT-VTD",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "exists-AFC-CSO-ACK",
+      "type": "rule_exists",
+      "input": "AFC-CSO-ACK"
+    },
+    {
+      "id": "exists-AGU-AGC-AIP",
+      "type": "rule_exists",
+      "input": "AGU-AGC-AIP"
+    },
+    {
+      "id": "exists-AGU-AGC-NAA",
+      "type": "rule_exists",
+      "input": "AGU-AGC-NAA"
+    },
+    {
+      "id": "exists-AGU-AGC-GRC",
+      "type": "rule_exists",
+      "input": "AGU-AGC-GRC"
+    },
+    {
+      "id": "exists-AGU-AGC-NAI",
+      "type": "rule_exists",
+      "input": "AGU-AGC-NAI"
+    },
+    {
+      "id": "timeline-A",
+      "type": "timeline",
+      "cert_class": "A"
+    },
+    {
+      "id": "timeline-B",
+      "type": "timeline",
+      "cert_class": "B"
+    },
+    {
+      "id": "timeline-C",
+      "type": "timeline",
+      "cert_class": "C"
+    },
+    {
+      "id": "timeline-D",
+      "type": "timeline",
+      "cert_class": "D"
+    },
+    {
+      "id": "timeline-b-0",
+      "type": "timeline",
+      "cert_class": "B"
+    },
+    {
+      "id": "timeline-b-1",
+      "type": "timeline",
+      "cert_class": "B"
+    },
+    {
+      "id": "timeline-b-2",
+      "type": "timeline",
+      "cert_class": "B"
+    },
+    {
+      "id": "timeline-b-3",
+      "type": "timeline",
+      "cert_class": "B"
+    },
+    {
+      "id": "timeline-b-4",
+      "type": "timeline",
+      "cert_class": "B"
+    },
+    {
+      "id": "timeline-b-5",
+      "type": "timeline",
+      "cert_class": "B"
+    },
+    {
+      "id": "lookup2-AGU-AGC-NAR",
+      "type": "rule_lookup",
+      "input": "AGU-AGC-NAR",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup2-AGU-AGC-TPP",
+      "type": "rule_lookup",
+      "input": "AGU-AGC-TPP",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup2-AGU-AGC-WKG",
+      "type": "rule_lookup",
+      "input": "AGU-AGC-WKG",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup2-AGU-AGC-LIA",
+      "type": "rule_lookup",
+      "input": "AGU-AGC-LIA",
+      "expect_confidence": "HIGH"
+    },
+    {
+      "id": "lookup2-AGU-AGC-SIN",
+      "type": "rule_lookup",
+      "input": "AGU-AGC-SIN",
+      "expect_confidence": "HIGH"
+    }
+  ],
+  "rule_count": 221,
+  "version": "2026.07.02.02"
+}

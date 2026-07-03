@@ -1,0 +1,27 @@
+steps:
+  - id: service_type
+    question: "What type of cloud service are you building?"
+    options: ["IaaS", "PaaS", "SaaS", "Other"]
+  - id: federal_data
+    question: "Will your service process, store, or maintain federal information?"
+    options: ["Yes", "No", "Maybe"]
+    branches:
+      No:
+        result: OUT_OF_SCOPE
+        reason: "No federal information — FedRAMP not required."
+  - id: multi_agency
+    question: "Is your service designed for use by multiple federal agencies?"
+    options: ["Yes", "No", "Single agency on cloud"]
+  - id: category
+    question: "Which category best describes your service?"
+    options:
+      - "Social media / comms"
+      - "Info provider"
+      - "General SaaS"
+      - "Negligible risk"
+  - id: impact
+    question: "If breached, impact would be:"
+    options: ["Negligible", "Minor", "Significant", "Debilitating"]
+    branches:
+      Negligible:
+        result: LIKELY_OUT_OF_SCOPE
